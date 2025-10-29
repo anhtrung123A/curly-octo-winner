@@ -68,9 +68,9 @@ const currentData = data.data.slice(
                           </label>
                           <div className=' font-bold  w-[25%] flex items-center gap-2 '>
                            <div className="avt w-[45px] h-[45px] bg-[#dddddd] text-[#000] text-[22px] font-medium rounded-full flex items-center justify-center ">
-                                              {getFirstAndLastInitials(student.student.userName)}
+                                              {getFirstAndLastInitials(student.student.fullName)}
                                             </div>
-                                <div className='ellipsis_2_lines text-[14px] font-medium'>{student.student.userName}</div>
+                                <div className='ellipsis_2_lines text-[14px] font-medium'>{student.student.fullName}</div>
                           </div>
                           <div className='whitespace-nowrap  font-bold  w-[20%]'>{student.student.email}</div>
 
@@ -83,8 +83,8 @@ const currentData = data.data.slice(
                         
                           
                           </div>
-                          <div className='whitespace-nowrap    flex-none w-[25%] text-[14px]'>{timestamp(student.doneAt)}</div>
-                          <div className='whitespace-nowrap    flex-auto text-center'>
+                          <div className='whitespace-nowrap flex-none w-[25%] text-[14px]'>{timestamp(student.doneAt)}</div>
+                          <div className='whitespace-nowrap flex-auto text-center'>
                                   <div className='text-[24px] cursor-pointer text-[#9fa4b1] pr-3 items-center w-full flex justify-center' >
                                       <icons.view className='text-black text-[14px]'></icons.view>
                                   </div>                     

@@ -62,7 +62,7 @@ const Login = () => {
             <form>
               <div className="mb-12">
                 <h3 className="text-gray-800 text-3xl font-extrabold">Đăng nhập</h3>
-                <p className="text-sm mt-4 text-gray-800">Don't have an account <a href="/register" className="text-blue-600 font-semibold hover:underline ml-1 whitespace-nowrap">Register here</a></p>
+                <p className="text-sm mt-4 text-gray-800">Don't have an account <a href="/vi/auth/register" className="text-blue-600 font-semibold hover:underline ml-1 whitespace-nowrap">Register here</a></p>
               </div>
 
               <div>

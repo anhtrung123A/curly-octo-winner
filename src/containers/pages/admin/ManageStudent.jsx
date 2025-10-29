@@ -203,7 +203,7 @@ const ManageStudent = () => {
                                 <div className='w-8 h-8 flex-shrink-0 rounded-full overflow-hidden'>
                                     <img src='https://cdn.pixabay.com/photo/2024/07/08/05/41/girl-8880144_640.png' className='w-full h-full object-cover'></img>
                                 </div>
-                                <div className='ellipsis_2_lines text-[14px]'>{student.studentInfo.userName}</div>
+                                <div className='ellipsis_2_lines text-[14px]'>{student.studentInfo.fullName}</div>
                             </div>
                             <div className='   w-[20%] flex items-center gap-2'>
                             {student.studentInfo.email}
@@ -230,7 +230,7 @@ const ManageStudent = () => {
                                 </span> */}
                             </div>
                             <div className='whitespace-nowrap    flex-none w-[25%] text-[14px]'>{timestamp(student.sendAt)}</div>
-                            <div className='whitespace-nowrap     flex-none w-[10%]'>{student.className}</div>
+                            <div className='whitespace-nowrap     flex-none w-[10%]'>{student.classroomName}</div>
                             <div className='whitespace-nowrap    flex-auto text-center'>
                                     <div className='text-[24px] cursor-pointer text-[#9fa4b1] pr-3 items-center w-full flex justify-center' onClick={() => showModal(student.id)}>
                                         <icons.view className='text-black text-[14px]'></icons.view>
